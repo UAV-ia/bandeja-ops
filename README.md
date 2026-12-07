@@ -1,4 +1,4 @@
-# Bandeja OPs 0.8.8 — instalador
+# Bandeja OPs 0.8.9 — instalador
 
 Aplicación de escritorio para Windows de Fast Transfer SRL (operaciones). Este repositorio solo contiene los instaladores; el código está en un repositorio privado.
 
@@ -14,4 +14,4 @@ Configuración → Aplicaciones → Bandeja OPs, o `Desinstalar Bandeja OPs` den
 ## Actualizar
 Dentro de la app: botón **Actualizar app**.
 
-SHA-256 de la 0.8.8: `d503d5111875d620d1155307d2e385f49dd9defba10c7e42bb5e2f69e264f743`
+SHA-256 de la 0.8.9: `7a271958d33ba9e737a17819d774a96ee825f3da1e7e938c8e9793bd33c52de0`
